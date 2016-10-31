@@ -1,4 +1,3 @@
-#PlaceLimiter
 The PlaceLimiter is a little bukkit plugin that allows the restriction for placing a specified amount of blocks.
 For more explanation a explained sample configuration and the available permission nodes are shown below.
 
